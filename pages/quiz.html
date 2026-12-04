@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Waste Awareness | Quiz</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-green">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">Food Waste Awareness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="storage.html">Storage</a></li>
+          <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+          <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+          <li class="nav-item"><a class="nav-link active" href="quiz.html" aria-current="page">Quiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1 class="display-5 fw-bold">How Food-Wise Are You?</h1>
+      <p class="lead mb-0">Answer 5 quick questions about your habits at home or in the dorm, then check your score.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="container my-5">
+      <p class="mb-4">Pick one answer for each question. Best answers get 2 points and okay answers get 1 point. Skipped questions get 0.</p>
+
+      <form id="quizForm">
+
+        <div class="card stat-card mb-4">
+          <div class="card-body">
+            <fieldset>
+              <legend class="h5">1. You have leftover rice after dinner. What do you do?</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q1" id="q1a" value="0">
+                <label class="form-check-label" for="q1a">Leave the pot on the counter overnight</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q1" id="q1b" value="1">
+                <label class="form-check-label" for="q1b">Throw it away</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q1" id="q1c" value="2">
+                <label class="form-check-label" for="q1c">Put it in a container in the fridge and make sinangag later</label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <div class="card stat-card mb-4">
+          <div class="card-body">
+            <fieldset>
+              <legend class="h5">2. How do you shop for groceries?</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q2" id="q2a" value="0">
+                <label class="form-check-label" for="q2a">I buy whatever looks good, with no list</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q2" id="q2b" value="2">
+                <label class="form-check-label" for="q2b">I check what I already have, then write a short list</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q2" id="q2c" value="1">
+                <label class="form-check-label" for="q2c">I bring a list, but I still add extras when things are on sale</label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <div class="card stat-card mb-4">
+          <div class="card-body">
+            <fieldset>
+              <legend class="h5">3. Your bananas are turning soft and brown. What now?</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q3" id="q3a" value="2">
+                <label class="form-check-label" for="q3a">Make banana pancakes or peel and freeze them</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q3" id="q3b" value="0">
+                <label class="form-check-label" for="q3b">Throw them away because they look old</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q3" id="q3c" value="1">
+                <label class="form-check-label" for="q3c">Leave them in the fruit bowl and hope someone eats them</label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <div class="card stat-card mb-4">
+          <div class="card-body">
+            <fieldset>
+              <legend class="h5">4. You cooked too much ulam for dinner. What do you do?</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q4" id="q4a" value="0">
+                <label class="form-check-label" for="q4a">Leave it uncovered on the table for the next meal</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q4" id="q4b" value="2">
+                <label class="form-check-label" for="q4b">Store it in a closed container in the fridge and eat it within 1 to 2 days</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q4" id="q4c" value="1">
+                <label class="form-check-label" for="q4c">Throw out the extra because reheating is a hassle</label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <div class="card stat-card mb-4">
+          <div class="card-body">
+            <fieldset>
+              <legend class="h5">5. What do you do with vegetable peels and scraps?</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q5" id="q5a" value="0">
+                <label class="form-check-label" for="q5a">Put everything in the trash</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q5" id="q5b" value="1">
+                <label class="form-check-label" for="q5b">Use some peels in cooking and throw out the rest</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="q5" id="q5c" value="2">
+                <label class="form-check-label" for="q5c">Save clean scraps for broth, or compost them</label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-success btn-lg" onclick="gradeQuiz()">Check My Score</button>
+      </form>
+
+      <div id="resultBox" class="alert alert-success mt-4" role="alert" style="display: none;"></div>
+
+      <p class="mt-4 mb-0">Ranks: 8 to 10 points is Zero-Waste Champion, 5 to 7 is Smart Saver, and 0 to 4 is Kitchen Rookie.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h2 class="h5 text-white">Food Waste Awareness</h2>
+          <p class="mb-0">A class project for Introduction to Computing. Made by a student, for students and households in the Philippines.</p>
+        </div>
+        <div class="col-md-6">
+          <h2 class="h5 text-white">Pages</h2>
+          <a href="../index.html">Home</a> |
+          <a href="../about.html">About</a> |
+          <a href="storage.html">Storage</a> |
+          <a href="recipes.html">Recipes</a> |
+          <a href="business.html">Business</a> |
+          <a href="quiz.html">Quiz</a> |
+          <a href="../contact.html">Contact</a>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center mb-0">&copy; 2026 Food Waste Awareness Project. Statistics from UNEP Food Waste Index Report 2024.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="../js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+body {
+  background-color: #f8f9fa;
+  color: #1b4332;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4, h5 { color: #1b4332; }
+
+/* navbar */
+.navbar-green { background-color: #1b4332; }
+.navbar-green .navbar-brand,
+.navbar-green .nav-link { color: #f8f9fa; }
+.navbar-green .nav-link:hover { color: #b7e4c7; }
+.navbar-green .nav-link.active {
+  color: #ffffff;
+  font-weight: bold;
+  border-bottom: 2px solid #b7e4c7;
+}
+
+/* banner */
+.hero { background-color: #1b4332; color: #f8f9fa; padding: 80px 0; }
+.hero h1 { color: #ffffff; }
+
+/* buttons */
+.btn-cream {
+  background-color: #f8f9fa;
+  color: #1b4332;
+  border: 2px solid #f8f9fa;
+  font-weight: bold;
+}
+.btn-cream:hover {
+  background-color: #b7e4c7;
+  border-color: #b7e4c7;
+  color: #1b4332;
+}
+.btn-outline-cream { color: #f8f9fa; border: 2px solid #f8f9fa; }
+.btn-outline-cream:hover { background-color: #f8f9fa; color: #1b4332; }
+
+/* cards */
+.stat-card {
+  background-color: #ffffff;
+  border: 1px solid #b7e4c7;
+  border-top: 5px solid #2d6a4f;
+}
+.stat-number {
+  color: #2d6a4f;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.step-card {
+  background-color: #d8f3dc;
+  border: 1px solid #95d5b2;
+}
+.step-badge { background-color: #1b4332; color: #ffffff; }
+
+/* page sto */
+.nav-pills .nav-link { color: #1b4332; }
+.nav-pills .nav-link.active {
+  background-color: #1b4332;
+  color: #ffffff;
+}
+.accordion-button:not(.collapsed) { background-color: #d8f3dc; color: #1b4332; }
+.form-check-input:checked { background-color: #1b4332; border-color: #1b4332; }
+
+/* float yarn */
+.stat-card:hover, .step-card:hover { border-color: #1b4332; box-shadow: 0 4px 10px #95d5b2; }
+.nav-pills .nav-link:not(.active):hover { background-color: #d8f3dc; }
+
+/* paa */
+.site-footer {
+  background-color: #1b4332;
+  color: #f8f9fa;
+  padding: 30px 0;
+}
+.site-footer a { color: #b7e4c7; }

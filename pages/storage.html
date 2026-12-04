@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Waste Awareness | Storage</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-green">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">Food Waste Awareness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="storage.html" aria-current="page">Storage</a></li>
+          <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+          <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+          <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Food Storage Guide</h1>
+      <p class="lead mb-0">Where to keep your food, and how long it lasts, even in a hot Philippine kitchen.</p>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="container my-5">
+      <h2>Quick Tip Search</h2>
+      <p>Type a food in lowercase, like rice, egg, chicken, bread, banana, or kangkong.</p>
+      <label for="foodSearch" class="form-label">Food to look up</label>
+      <div class="input-group">
+        <input type="text" class="form-control" id="foodSearch" placeholder="Example: rice">
+        <button class="btn btn-success" type="button" onclick="findFood()">Search</button>
+      </div>
+      <div id="tipBox" class="alert alert-success mt-3" role="alert" style="display: none;"></div>
+    </section>
+
+    <section class="container my-5">
+      <h2 class="mb-3">Browse by Storage Spot</h2>
+
+      <ul class="nav nav-pills mb-4" id="storageTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="allTab" data-bs-toggle="pill" data-bs-target="#allPane" type="button" role="tab" aria-controls="allPane" aria-selected="true">All</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="fridgeTab" data-bs-toggle="pill" data-bs-target="#fridgePane" type="button" role="tab" aria-controls="fridgePane" aria-selected="false">Fridge</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="freezerTab" data-bs-toggle="pill" data-bs-target="#freezerPane" type="button" role="tab" aria-controls="freezerPane" aria-selected="false">Freezer</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pantryTab" data-bs-toggle="pill" data-bs-target="#pantryPane" type="button" role="tab" aria-controls="pantryPane" aria-selected="false">Pantry</button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="storageTabContent">
+
+        <div class="tab-pane fade show active" id="allPane" role="tabpanel" aria-labelledby="allTab" tabindex="0">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Cooked Rice</h3>
+                <span class="badge step-badge">Fridge</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 1 to 2 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 1 month</p>
+                <p class="card-text">Cool it within an hour, then keep it in a closed container. Reheat until steaming hot, and only once. Great for sinangag.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Leafy Greens</h3>
+                <span class="badge step-badge">Fridge</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 3 to 5 days</p>
+                <p class="card-text">For kangkong, pechay, and lettuce. Dry them well, wrap in a paper towel, and put them in a container or bag.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Eggs</h3>
+                <span class="badge step-badge">Fridge</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 3 to 5 weeks</p>
+                <p class="card-text">Keep them in the carton on a shelf, not in the door. Check the date on the carton.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Raw Chicken</h3>
+                <span class="badge step-badge">Fridge</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 1 to 2 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 9 months</p>
+                <p class="card-text">Store it on the bottom shelf in a sealed container so juices don't drip on other food. Thaw in the fridge, not on the counter.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Bananas</h3>
+                <span class="badge step-badge">Pantry</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 3 to 5 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> 2 to 3 months (peeled)</p>
+                <p class="card-text">Keep them at room temperature, away from the sun. Peel and freeze overripe ones for banana bread or shakes.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Bread</h3>
+                <span class="badge step-badge">Pantry</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 2 to 3 days (humid weather)</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 3 months</p>
+                <p class="card-text">Freeze extra slices in a sealed bag and toast them straight from the freezer.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Uncooked Rice</h3>
+                <span class="badge step-badge">Pantry</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 6 to 12 months</p>
+                <p class="card-text">Use an airtight container in a dry spot to keep out moisture and bukbok (weevils).</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Canned Goods</h3>
+                <span class="badge step-badge">Pantry</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> until the best-before date (unopened)</p>
+                <p class="mb-1"><strong>After opening:</strong> fridge, 3 to 4 days</p>
+                <p class="card-text">Don't keep leftovers in the open can. Move them to a clean container and refrigerate.</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="fridgePane" role="tabpanel" aria-labelledby="fridgeTab" tabindex="0">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Cooked Rice</h3>
+                <span class="badge step-badge">Fridge</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 1 to 2 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 1 month</p>
+                <p class="card-text">Cool it within an hour, then keep it in a closed container. Reheat until steaming hot, and only once. Great for sinangag.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Leafy Greens</h3>
+                <span class="badge step-badge">Fridge</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 3 to 5 days</p>
+                <p class="card-text">For kangkong, pechay, and lettuce. Dry them well, wrap in a paper towel, and put them in a container or bag.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Eggs</h3>
+                <span class="badge step-badge">Fridge</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 3 to 5 weeks</p>
+                <p class="card-text">Keep them in the carton on a shelf, not in the door. Check the date on the carton.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Raw Chicken</h3>
+                <span class="badge step-badge">Fridge</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 1 to 2 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 9 months</p>
+                <p class="card-text">Store it on the bottom shelf in a sealed container so juices don't drip on other food. Thaw in the fridge, not on the counter.</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="freezerPane" role="tabpanel" aria-labelledby="freezerTab" tabindex="0">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Cooked Rice</h3>
+                <span class="badge step-badge">Fridge</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 1 to 2 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 1 month</p>
+                <p class="card-text">Cool it within an hour, then keep it in a closed container. Reheat until steaming hot, and only once. Great for sinangag.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Raw Chicken</h3>
+                <span class="badge step-badge">Fridge</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Fridge:</strong> 1 to 2 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 9 months</p>
+                <p class="card-text">Store it on the bottom shelf in a sealed container so juices don't drip on other food. Thaw in the fridge, not on the counter.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Bananas</h3>
+                <span class="badge step-badge">Pantry</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 3 to 5 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> 2 to 3 months (peeled)</p>
+                <p class="card-text">Keep them at room temperature, away from the sun. Peel and freeze overripe ones for banana bread or shakes.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Bread</h3>
+                <span class="badge step-badge">Pantry</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 2 to 3 days (humid weather)</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 3 months</p>
+                <p class="card-text">Freeze extra slices in a sealed bag and toast them straight from the freezer.</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="pantryPane" role="tabpanel" aria-labelledby="pantryTab" tabindex="0">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Bananas</h3>
+                <span class="badge step-badge">Pantry</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 3 to 5 days</p>
+                <p class="mb-1"><strong>Freezer:</strong> 2 to 3 months (peeled)</p>
+                <p class="card-text">Keep them at room temperature, away from the sun. Peel and freeze overripe ones for banana bread or shakes.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Bread</h3>
+                <span class="badge step-badge">Pantry</span> <span class="badge step-badge">Freezer</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 2 to 3 days (humid weather)</p>
+                <p class="mb-1"><strong>Freezer:</strong> up to 3 months</p>
+                <p class="card-text">Freeze extra slices in a sealed bag and toast them straight from the freezer.</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Uncooked Rice</h3>
+                <span class="badge step-badge">Pantry</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> 6 to 12 months</p>
+                <p class="card-text">Use an airtight container in a dry spot to keep out moisture and bukbok (weevils).</p>
+              </div></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="card step-card h-100"><div class="card-body">
+                <h3 class="h5">Canned Goods</h3>
+                <span class="badge step-badge">Pantry</span>
+                <p class="mt-2 mb-1"><strong>Pantry:</strong> until the best-before date (unopened)</p>
+                <p class="mb-1"><strong>After opening:</strong> fridge, 3 to 4 days</p>
+                <p class="card-text">Don't keep leftovers in the open can. Move them to a clean container and refrigerate.</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="mt-4 mb-0">These times are general guides. If food smells or looks off, do not eat it.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h2 class="h5 text-white">Food Waste Awareness</h2>
+          <p class="mb-0">A class project for Introduction to Computing. Made by a student, for students and households in the Philippines.</p>
+        </div>
+        <div class="col-md-6">
+          <h2 class="h5 text-white">Pages</h2>
+          <a href="../index.html">Home</a> |
+          <a href="../about.html">About</a> |
+          <a href="storage.html">Storage</a> |
+          <a href="recipes.html">Recipes</a> |
+          <a href="business.html">Business</a> |
+          <a href="quiz.html">Quiz</a> |
+          <a href="../contact.html">Contact</a>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center mb-0">&copy; 2026 Food Waste Awareness Project. Statistics from UNEP Food Waste Index Report 2024.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="../js/storage.js"></script>
+</body>
+</html>
